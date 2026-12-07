@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="852" height="104" viewBox="0 0 852 104" fill="none">
+  <rect x="0.5" y="0.5" width="851" height="103" rx="8" fill="#FAFBFD" stroke="#D8DEE4"/>
+  <g transform="translate(24, 22)">
+    <rect x="0" y="0" width="11" height="11" rx="2" fill="#EBEDF0"/>
+    <rect x="16" y="0" width="11" height="11" rx="2" fill="#D0D4DA"/>
+    <rect x="32" y="0" width="11" height="11" rx="2" fill="#9AA0A8"/>
+    <rect x="48" y="0" width="11" height="11" rx="2" fill="#575E66"/>
+    <rect x="64" y="0" width="11" height="11" rx="2" fill="#24292F"/>
+    <rect x="80" y="0" width="11" height="11" rx="2" fill="#EBEDF0"/>
+    <rect x="96" y="0" width="11" height="11" rx="2" fill="#D0D4DA"/>
+    <rect x="112" y="0" width="11" height="11" rx="2" fill="#EBEDF0"/>
+    <rect x="128" y="0" width="11" height="11" rx="2" fill="#9AA0A8"/>
+    <rect x="144" y="0" width="11" height="11" rx="2" fill="#575E66"/>
+    <rect x="160" y="0" width="11" height="11" rx="2" fill="#24292F"/>
+    <rect x="176" y="0" width="11" height="11" rx="2" fill="#575E66"/>
+    <rect x="192" y="0" width="11" height="11" rx="2" fill="#9AA0A8"/>
+    <rect x="208" y="0" width="11" height="11" rx="2" fill="#D0D4DA"/>
+    <rect x="224" y="0" width="11" height="11" rx="2" fill="#EBEDF0"/>
+    <rect x="0" y="16" width="11" height="11" rx="2" fill="#D0D4DA"/>
+    <rect x="16" y="16" width="11" height="11" rx="2" fill="#9AA0A8"/>
+    <rect x="32" y="16" width="11" height="11" rx="2" fill="#575E66"/>
+    <rect x="48" y="16" width="11" height="11" rx="2" fill="#24292F"/>
+    <rect x="64" y="16" width="11" height="11" rx="2" fill="#1F2328"/>
+    <rect x="80" y="16" width="11" height="11" rx="2" fill="#1F2328"/>
+    <rect x="96" y="16" width="11" height="11" rx="2" fill="#1F2328"/>
+    <rect x="112" y="16" width="11" height="11" rx="2" fill="#1F2328"/>
+    <rect x="128" y="16" width="11" height="11" rx="2" fill="#D0D4DA"/>
+    <rect x="144" y="16" width="11" height="11" rx="2" fill="#EBEDF0"/>
+    <rect x="160" y="16" width="11" height="11" rx="2" fill="#9AA0A8"/>
+    <rect x="176" y="16" width="11" height="11" rx="2" fill="#D0D4DA"/>
+    <rect x="192" y="16" width="11" height="11" rx="2" fill="#EBEDF0"/>
+    <rect x="208" y="16" width="11" height="11" rx="2" fill="#575E66"/>
+    <rect x="224" y="16" width="11" height="11" rx="2" fill="#24292F"/>
+    <rect x="0" y="32" width="11" height="11" rx="2" fill="#EBEDF0"/>
+    <rect x="16" y="32" width="11" height="11" rx="2" fill="#EBEDF0"/>
+    <rect x="32" y="32" width="11" height="11" rx="2" fill="#D0D4DA"/>
+    <rect x="48" y="32" width="11" height="11" rx="2" fill="#9AA0A8"/>
+    <rect x="64" y="32" width="11" height="11" rx="2" fill="#EBEDF0"/>
+    <rect x="80" y="32" width="11" height="11" rx="2" fill="#D0D4DA"/>
+    <rect x="96" y="32" width="11" height="11" rx="2" fill="#9AA0A8"/>
+    <rect x="112" y="32" width="11" height="11" rx="2" fill="#1F2328"/>
+    <rect x="128" y="32" width="11" height="11" rx="2" fill="#1F2328"/>
+    <rect x="144" y="32" width="11" height="11" rx="2" fill="#1F2328"/>
+    <rect x="160" y="32" width="11" height="11" rx="2" fill="#575E66"/>
+    <rect x="176" y="32" width="11" height="11" rx="2" fill="#EBEDF0"/>
+    <rect x="192" y="32" width="11" height="11" rx="2" fill="#D0D4DA"/>
+    <rect x="208" y="32" width="11" height="11" rx="2" fill="#9AA0A8"/>
+    <rect x="224" y="32" width="11" height="11" rx="2" fill="#EBEDF0"/>
+  </g>
+  <text x="286" y="48" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">Monochrome Contribution Snake</text>
+  <text x="286" y="68" fill="#6E7781" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="12">推送并在 GitHub Actions 运行一次「Update Profile Cards」后，此处将自动替换为实时灰阶贪吃蛇动画。</text>
+</svg>
