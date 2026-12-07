@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Generate monochrome stats card
+      - name: Auto-fetch pinned works, language ratio & stats
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
@@ -34,14 +34,14 @@ jobs:
             assets/cards/snake-light.svg?palette=github-light&color_dots=#ebedf0,#d0d4da,#9aa0a8,#575e66,#24292f&color_snake=#1f2328
             assets/cards/snake-dark.svg?palette=github-dark&color_dots=#161b22,#2b313a,#525965,#8b949e,#e6edf3&color_snake=#f0f6fc
 
-      - name: Commit updated SVG assets
+      - name: Commit updated profile cards & links
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/cards/
+          git add README.md assets/cards/
           if git diff --staged --quiet; then
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "chore: update monochrome profile cards"
+          git commit -m "chore: sync profile cards"
           git push

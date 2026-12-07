@@ -35,20 +35,35 @@
 
 ### Selected Works
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><strong><a href="https://github.com/Nerakolox/Snoop">Snoop</a></strong><br><sub>本地优先的桌面键鼠活动统计，用时间线和热力图看清使用习惯。</sub></td>
-    <td width="50%" valign="top"><strong><a href="https://github.com/Nerakolox/Nerakolo-web">Nerakolo</a></strong><br><sub>我的个人网站，用手绘线稿、签名与留白记录兴趣。</sub></td>
-  </tr>
-</table>
+<!-- WORKS:START -->
+<p align="center">
+  <a href="https://github.com/Nerakolox/Snoop">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/work-1-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/work-1-light.svg">
+      <img src="assets/cards/work-1-light.svg" alt="Snoop" width="48.5%">
+    </picture>
+  </a>&nbsp;<a href="https://github.com/Nerakolox/Nerakolo-web">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/work-2-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/work-2-light.svg">
+      <img src="assets/cards/work-2-light.svg" alt="Nerakolo-web" width="48.5%">
+    </picture>
+  </a>
+</p>
+<!-- WORKS:END -->
 
-### Activity
+### Activity & Stack
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cards/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/cards/stats-light.svg">
-    <img src="assets/cards/stats-light.svg" alt="Nerakolox GitHub Activity" width="100%">
+    <img src="assets/cards/stats-light.svg" alt="Nerakolox Activity Overview" width="48.5%">
+  </picture>&nbsp;<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cards/languages-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/cards/languages-light.svg">
+    <img src="assets/cards/languages-light.svg" alt="Nerakolox Language Ratio" width="48.5%">
   </picture>
 </p>
 

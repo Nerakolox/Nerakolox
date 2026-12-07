@@ -1,34 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="852" height="148" viewBox="0 0 852 148" fill="none">
-  <rect x="0.5" y="0.5" width="851" height="147" rx="8" fill="#FAFBFD" stroke="#D8DEE4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" fill="none">
+  <rect x="0.5" y="0.5" width="419" height="203" rx="8" fill="#FAFBFD" stroke="#D8DEE4"/>
 
-  <text x="26" y="36" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.06em">CONTRIBUTIONS (1Y)</text>
-  <text x="26" y="72" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="600">599</text>
+  <text x="22" y="30" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.08em">ACTIVITY OVERVIEW</text>
+  <text x="398" y="30" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">@Nerakolox</text>
 
-  <line x1="186" y1="24" x2="186" y2="78" stroke="#D8DEE4"/>
+  <text x="22" y="72" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="600">598</text>
+  <text x="22" y="90" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Contributions (1Y)</text>
 
-  <text x="208" y="36" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.06em">PUBLIC REPOS</text>
-  <text x="208" y="72" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="600">16</text>
+  <line x1="168" y1="48" x2="168" y2="92" stroke="#E5E9EE"/>
 
-  <line x1="342" y1="24" x2="342" y2="78" stroke="#D8DEE4"/>
+  <text x="186" y="72" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="600">16</text>
+  <text x="186" y="90" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Public Repos</text>
 
-  <text x="364" y="36" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.06em">TOTAL STARS</text>
-  <text x="364" y="72" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="600">20</text>
+  <line x1="296" y1="48" x2="296" y2="92" stroke="#E5E9EE"/>
 
-  <text x="488" y="36" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.06em">LANGUAGE DISTRIBUTION</text>
-  <rect x="488" y="50" width="194" height="9" rx="2" fill="#1F2328"/>
-  <rect x="685" y="50" width="59" height="9" rx="2" fill="#57606A"/>
-  <rect x="747" y="50" width="36" height="9" rx="2" fill="#8C959F"/>
-  <rect x="786" y="50" width="40" height="9" rx="2" fill="#D0D7DE"/>
-  <circle cx="493" cy="76" r="3.5" fill="#1F2328"/>
-  <text x="502" y="80" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">TS 59%</text>
-  <circle cx="582" cy="76" r="3.5" fill="#57606A"/>
-  <text x="591" y="80" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Rust 18%</text>
-  <circle cx="668" cy="76" r="3.5" fill="#8C959F"/>
-  <text x="677" y="80" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">CSS 11%</text>
-  <circle cx="756" cy="76" r="3.5" fill="#D0D7DE"/>
-  <text x="765" y="80" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Other 12%</text>
+  <text x="314" y="72" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="600">23</text>
+  <text x="314" y="90" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Total Stars</text>
 
-  <line x1="24" y1="104" x2="828" y2="104" stroke="#E5E9EE"/>
-  <text x="26" y="128" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">@Nerakolox · Monochrome Telemetry</text>
-  <text x="826" y="128" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">synced 2026-12-07 · GitHub Actions</text>
+  <line x1="22" y1="108" x2="398" y2="108" stroke="#E5E9EE"/>
+
+  <rect x="22" y="153" width="24" height="17" rx="3" fill="#858E99"/>
+  <rect x="54" y="145" width="24" height="25" rx="3" fill="#525B66"/>
+  <rect x="86" y="149" width="24" height="21" rx="3" fill="#525B66"/>
+  <rect x="118" y="138" width="24" height="32" rx="3" fill="#1F2328"/>
+  <rect x="150" y="130" width="24" height="40" rx="3" fill="#1F2328"/>
+  <rect x="182" y="143" width="24" height="27" rx="3" fill="#525B66"/>
+  <rect x="214" y="126" width="24" height="44" rx="3" fill="#1F2328"/>
+  <rect x="246" y="133" width="24" height="37" rx="3" fill="#1F2328"/>
+  <rect x="278" y="136" width="24" height="34" rx="3" fill="#1F2328"/>
+  <rect x="310" y="141" width="24" height="29" rx="3" fill="#525B66"/>
+  <rect x="342" y="139" width="24" height="31" rx="3" fill="#525B66"/>
+  <rect x="374" y="152" width="24" height="18" rx="3" fill="#858E99"/>
+
+  <text x="22" y="189" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">LAST 12 MONTHS</text>
+  <text x="398" y="189" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">auto-synced daily</text>
 </svg>

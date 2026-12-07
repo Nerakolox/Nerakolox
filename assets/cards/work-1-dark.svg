@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="132" viewBox="0 0 420 132" fill="none">
+  <rect x="0.5" y="0.5" width="419" height="131" rx="8" fill="#12171F" stroke="#30363D"/>
+  <text x="22" y="33" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">Snoop</text>
+  <text x="398" y="32" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">↗</text>
+  <text x="22" y="61" fill="#9198A1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', Helvetica, Arial, sans-serif" font-size="12.5">本地优先的桌面活动追踪器，适用于 Windows/macOS。</text>
+  <text x="22" y="81" fill="#9198A1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', Helvetica, Arial, sans-serif" font-size="12.5">应用使用时间、输入强度、键盘热力图，不上云。</text>
+  <line x1="22" y1="98" x2="398" y2="98" stroke="#21262D"/>
+  <circle cx="26" cy="114" r="3.5" fill="#F0F6FC"/>
+  <text x="36" y="118" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">TypeScript</text>
+  <text x="398" y="118" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">★ 16   ⑂ 1</text>
+</svg>

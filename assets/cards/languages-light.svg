@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" fill="none">
+  <rect x="0.5" y="0.5" width="419" height="203" rx="8" fill="#FAFBFD" stroke="#D8DEE4"/>
+
+  <text x="22" y="30" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.08em">TECH STACK · LANGUAGES</text>
+  <text x="398" y="30" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">BY CODE RATIO</text>
+
+  <circle cx="80" cy="114" r="44" fill="none" stroke="#EAECEF" stroke-width="13"/>
+  <circle cx="80" cy="114" r="44" fill="none" stroke="#1F2328" stroke-width="13" stroke-dasharray="158.85 117.61" stroke-dashoffset="0.00" transform="rotate(-90 80 114)"/>
+  <circle cx="80" cy="114" r="44" fill="none" stroke="#525B66" stroke-width="13" stroke-dasharray="52.14 224.32" stroke-dashoffset="-161.45" transform="rotate(-90 80 114)"/>
+  <circle cx="80" cy="114" r="44" fill="none" stroke="#858E99" stroke-width="13" stroke-dasharray="32.23 244.23" stroke-dashoffset="-216.19" transform="rotate(-90 80 114)"/>
+  <circle cx="80" cy="114" r="44" fill="none" stroke="#B4BCC6" stroke-width="13" stroke-dasharray="12.33 264.13" stroke-dashoffset="-251.02" transform="rotate(-90 80 114)"/>
+  <circle cx="80" cy="114" r="44" fill="none" stroke="#D4DAE1" stroke-width="13" stroke-dasharray="7.91 268.55" stroke-dashoffset="-265.95" transform="rotate(-90 80 114)"/>
+
+  <text x="80" y="112" text-anchor="middle" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600">TS</text>
+  <text x="80" y="128" text-anchor="middle" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">58%</text>
+
+  <circle cx="158" cy="58" r="3.5" fill="#1F2328"/>
+  <text x="168" y="62" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">TypeScript</text>
+  <text x="398" y="62" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">58.4%</text>
+  <rect x="154" y="69" width="244" height="4.5" rx="2.25" fill="#EAECEF"/>
+  <rect x="154" y="69" width="142" height="4.5" rx="2.25" fill="#1F2328"/>
+
+  <circle cx="158" cy="86" r="3.5" fill="#525B66"/>
+  <text x="168" y="90" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">JavaScript</text>
+  <text x="398" y="90" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">19.8%</text>
+  <rect x="154" y="97" width="244" height="4.5" rx="2.25" fill="#EAECEF"/>
+  <rect x="154" y="97" width="48" height="4.5" rx="2.25" fill="#525B66"/>
+
+  <circle cx="158" cy="114" r="3.5" fill="#858E99"/>
+  <text x="168" y="118" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">Python</text>
+  <text x="398" y="118" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">12.6%</text>
+  <rect x="154" y="125" width="244" height="4.5" rx="2.25" fill="#EAECEF"/>
+  <rect x="154" y="125" width="31" height="4.5" rx="2.25" fill="#858E99"/>
+
+  <circle cx="158" cy="142" r="3.5" fill="#B4BCC6"/>
+  <text x="168" y="146" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">Vue</text>
+  <text x="398" y="146" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">5.4%</text>
+  <rect x="154" y="153" width="244" height="4.5" rx="2.25" fill="#EAECEF"/>
+  <rect x="154" y="153" width="13" height="4.5" rx="2.25" fill="#B4BCC6"/>
+
+  <circle cx="158" cy="170" r="3.5" fill="#D4DAE1"/>
+  <text x="168" y="174" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">Other</text>
+  <text x="398" y="174" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">3.8%</text>
+  <rect x="154" y="181" width="244" height="4.5" rx="2.25" fill="#EAECEF"/>
+  <rect x="154" y="181" width="9" height="4.5" rx="2.25" fill="#D4DAE1"/>
+</svg>
