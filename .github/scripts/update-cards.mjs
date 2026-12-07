@@ -65,10 +65,10 @@ async function fetchGraphQL(query, variables) {
   return json.errors ? null : json.data;
 }
 
-// Wrap Chinese/English text cleanly into at most 2 lines by visual width
+// Wrap real GitHub description cleanly into at most 2 lines; return empty lines if no description
 function wrapTwoLines(text, maxUnits = 46) {
   const clean = String(text || '').replace(/\s+/g, ' ').trim();
-  if (!clean) return ['Personal repository on GitHub.', ''];
+  if (!clean) return ['', ''];
 
   const charUnits = (ch) => (/[\u2E80-\u9FFF\uF900-\uFAFF\uFF00-\uFFEF]/.test(ch) ? 2 : 1);
   const lines = ['', ''];
@@ -110,7 +110,7 @@ function renderWorkCard(repo, theme) {
     : repo.name;
   const [line1, line2] = wrapTwoLines(repo.description, 46);
   const lang = repo.language || 'Repository';
-  const metaRight = repo.forks > 0 ? `★ ${repo.stars}   ⑂ ${repo.forks}` : `★ ${repo.stars}`;
+  const updated = repo.pushedAt ? `Updated ${String(repo.pushedAt).slice(0, 7)}` : '';
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="420" height="132" viewBox="0 0 420 132" fill="none">
   <rect x="0.5" y="0.5" width="419" height="131" rx="8" fill="${theme.bg}" stroke="${theme.border}"/>
@@ -121,12 +121,12 @@ function renderWorkCard(repo, theme) {
   <line x1="22" y1="98" x2="398" y2="98" stroke="${theme.divider}"/>
   <circle cx="26" cy="114" r="3.5" fill="${theme.bars[0]}"/>
   <text x="36" y="118" fill="${theme.muted}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">${escapeXml(lang)}</text>
-  <text x="398" y="118" text-anchor="end" fill="${theme.muted}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">${escapeXml(metaRight)}</text>
+  <text x="398" y="118" text-anchor="end" fill="${theme.muted}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">${escapeXml(updated)}</text>
 </svg>
 `;
 }
 
-function renderStatsCard({ contributions, publicRepos, totalStars, monthlyBars, updatedAt }, theme) {
+function renderStatsCard({ contributions, activeDays, publicRepos, monthlyBars, updatedAt }, theme) {
   const maxVal = Math.max(1, ...monthlyBars);
   const barCount = monthlyBars.length;
   const chartLeft = 22;
@@ -159,13 +159,13 @@ function renderStatsCard({ contributions, publicRepos, totalStars, monthlyBars, 
 
   <line x1="168" y1="48" x2="168" y2="92" stroke="${theme.divider}"/>
 
-  <text x="186" y="72" fill="${theme.title}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="600">${publicRepos}</text>
-  <text x="186" y="90" fill="${theme.muted}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Public Repos</text>
+  <text x="186" y="72" fill="${theme.title}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="600">${activeDays}</text>
+  <text x="186" y="90" fill="${theme.muted}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Active Days</text>
 
   <line x1="296" y1="48" x2="296" y2="92" stroke="${theme.divider}"/>
 
-  <text x="314" y="72" fill="${theme.title}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="600">${totalStars}</text>
-  <text x="314" y="90" fill="${theme.muted}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Total Stars</text>
+  <text x="314" y="72" fill="${theme.title}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="600">${publicRepos}</text>
+  <text x="314" y="90" fill="${theme.muted}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Public Repos</text>
 
   <line x1="22" y1="108" x2="398" y2="108" stroke="${theme.divider}"/>
 
@@ -263,9 +263,7 @@ async function main() {
   const repos = await fetchJson(`https://api.github.com/users/${USERNAME}/repos?per_page=100&type=owner`);
 
   const ownRepos = repos.filter((r) => !r.fork);
-  const totalStars = ownRepos.reduce((sum, r) => sum + (r.stargazers_count || 0), 0);
 
-  // Aggregate real language bytes across all owned non-fork repositories
   const langBytes = new Map();
   for (const r of ownRepos) {
     if (!r.languages_url) continue;
@@ -304,8 +302,8 @@ async function main() {
     languages = list;
   }
 
-  // GraphQL query for Pinned Repos + 1-year Contributions & Monthly Sparkline
   let contributions = 598;
+  let activeDays = 146;
   let monthlyBars = [28, 42, 36, 54, 68, 45, 74, 62, 58, 49, 52, 30];
   let pinnedWorks = [];
 
@@ -318,8 +316,7 @@ async function main() {
               name
               url
               description
-              stargazerCount
-              forkCount
+              pushedAt
               owner { login }
               primaryLanguage { name }
             }
@@ -348,12 +345,16 @@ async function main() {
     }
     if (Array.isArray(cal.weeks) && cal.weeks.length > 0) {
       const byMonth = new Map();
+      let daysWithCommits = 0;
       for (const week of cal.weeks) {
         for (const day of week.contributionDays || []) {
+          const cnt = day.contributionCount || 0;
+          if (cnt > 0) daysWithCommits += 1;
           const ym = String(day.date).slice(0, 7);
-          byMonth.set(ym, (byMonth.get(ym) || 0) + (day.contributionCount || 0));
+          byMonth.set(ym, (byMonth.get(ym) || 0) + cnt);
         }
       }
+      activeDays = daysWithCommits;
       const recent12 = [...byMonth.entries()].sort((a, b) => a[0].localeCompare(b[0])).slice(-12);
       if (recent12.length > 0) {
         monthlyBars = recent12.map(([, count]) => count);
@@ -370,16 +371,14 @@ async function main() {
       url: n.url,
       description: n.description || '',
       language: n.primaryLanguage?.name || 'Code',
-      stars: n.stargazerCount || 0,
-      forks: n.forkCount || 0,
+      pushedAt: n.pushedAt || '',
     }));
 
-  // Fallback to top starred own repos (excluding profile repo) if fewer than 2 pinned
   if (pinnedWorks.length < 2) {
     const existing = new Set(pinnedWorks.map((w) => w.url));
     const fallbackRepos = ownRepos
       .filter((r) => r.name.toLowerCase() !== USERNAME.toLowerCase() && !existing.has(r.html_url))
-      .sort((a, b) => (b.stargazers_count || 0) - (a.stargazers_count || 0));
+      .sort((a, b) => new Date(b.pushed_at || 0) - new Date(a.pushed_at || 0));
     for (const r of fallbackRepos) {
       if (pinnedWorks.length >= 2) break;
       pinnedWorks.push({
@@ -388,8 +387,7 @@ async function main() {
         url: r.html_url,
         description: r.description || '',
         language: r.language || 'Code',
-        stars: r.stargazers_count || 0,
-        forks: r.forks_count || 0,
+        pushedAt: r.pushed_at || '',
       });
     }
   }
@@ -407,8 +405,8 @@ async function main() {
   const updatedAt = new Date().toISOString().slice(0, 10);
   const statsPayload = {
     contributions,
+    activeDays,
     publicRepos: user.public_repos ?? ownRepos.length,
-    totalStars,
     monthlyBars,
     updatedAt,
   };
