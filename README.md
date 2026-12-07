@@ -35,35 +35,12 @@
 
 ### Selected Works
 
-<p align="center">
-  <a href="https://github.com/Nerakolox/Snoop">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/snoop-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/snoop-light.svg">
-      <img src="assets/cards/snoop-light.svg" alt="Snoop" width="48.5%">
-    </picture>
-  </a>&nbsp;<a href="https://github.com/Nerakolox/foreman-skill">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/foreman-skill-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/foreman-skill-light.svg">
-      <img src="assets/cards/foreman-skill-light.svg" alt="foreman-skill" width="48.5%">
-    </picture>
-  </a>
-  <br>
-  <a href="https://github.com/Nerakolox/Nerakolo-web">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/nerakolo-web-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/nerakolo-web-light.svg">
-      <img src="assets/cards/nerakolo-web-light.svg" alt="Nerakolo-web" width="48.5%">
-    </picture>
-  </a>&nbsp;<a href="https://github.com/DuskbitStudio/MeMeMio">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/mememio-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/mememio-light.svg">
-      <img src="assets/cards/mememio-light.svg" alt="DuskbitStudio / MeMeMio" width="48.5%">
-    </picture>
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/Nerakolox/Snoop">Snoop</a></strong><br><sub>本地优先的桌面键鼠活动统计，用时间线和热力图看清使用习惯。</sub></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/Nerakolox/Nerakolo-web">Nerakolo</a></strong><br><sub>我的个人网站，用手绘线稿、签名与留白记录兴趣。</sub></td>
+  </tr>
+</table>
 
 ### Activity
 
