@@ -4,12 +4,12 @@
   <text x="22" y="30" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.08em">ACTIVITY OVERVIEW</text>
   <text x="398" y="30" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">@Nerakolox</text>
 
-  <text x="22" y="72" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="600">603</text>
+  <text x="22" y="72" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="600">621</text>
   <text x="22" y="90" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Contributions (1Y)</text>
 
   <line x1="168" y1="48" x2="168" y2="92" stroke="#E5E9EE"/>
 
-  <text x="186" y="72" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="600">77</text>
+  <text x="186" y="72" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="600">79</text>
   <text x="186" y="90" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Active Days</text>
 
   <line x1="296" y1="48" x2="296" y2="92" stroke="#E5E9EE"/>
@@ -30,8 +30,8 @@
   <rect x="278" y="129" width="24" height="41" rx="3" fill="#1F2328"/>
   <rect x="310" y="151" width="24" height="19" rx="3" fill="#525B66"/>
   <rect x="342" y="158" width="24" height="12" rx="3" fill="#858E99"/>
-  <rect x="374" y="166" width="24" height="4" rx="3" fill="#B4BCC6"/>
+  <rect x="374" y="164" width="24" height="6" rx="3" fill="#B4BCC6"/>
 
   <text x="22" y="189" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">LAST 12 MONTHS</text>
-  <text x="398" y="189" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">synced 2026-12-10</text>
+  <text x="398" y="189" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">synced 2026-12-11</text>
 </svg>
