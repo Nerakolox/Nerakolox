@@ -5,37 +5,37 @@
   <text x="398" y="30" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">BY CODE RATIO</text>
 
   <circle cx="80" cy="114" r="44" fill="none" stroke="#EAECEF" stroke-width="13"/>
-  <circle cx="80" cy="114" r="44" fill="none" stroke="#1F2328" stroke-width="13" stroke-dasharray="153.88 122.58" stroke-dashoffset="0.00" transform="rotate(-90 80 114)"/>
-  <circle cx="80" cy="114" r="44" fill="none" stroke="#525B66" stroke-width="13" stroke-dasharray="53.80 222.66" stroke-dashoffset="-156.48" transform="rotate(-90 80 114)"/>
-  <circle cx="80" cy="114" r="44" fill="none" stroke="#858E99" stroke-width="13" stroke-dasharray="35.28 241.19" stroke-dashoffset="-212.87" transform="rotate(-90 80 114)"/>
-  <circle cx="80" cy="114" r="44" fill="none" stroke="#B4BCC6" stroke-width="13" stroke-dasharray="10.95 265.51" stroke-dashoffset="-250.75" transform="rotate(-90 80 114)"/>
-  <circle cx="80" cy="114" r="44" fill="none" stroke="#D4DAE1" stroke-width="13" stroke-dasharray="9.56 266.90" stroke-dashoffset="-264.30" transform="rotate(-90 80 114)"/>
+  <circle cx="80" cy="114" r="44" fill="none" stroke="#1F2328" stroke-width="13" stroke-dasharray="149.45 127.01" stroke-dashoffset="0.00" transform="rotate(-90 80 114)"/>
+  <circle cx="80" cy="114" r="44" fill="none" stroke="#525B66" stroke-width="13" stroke-dasharray="58.77 217.69" stroke-dashoffset="-152.05" transform="rotate(-90 80 114)"/>
+  <circle cx="80" cy="114" r="44" fill="none" stroke="#858E99" stroke-width="13" stroke-dasharray="33.34 243.12" stroke-dashoffset="-213.43" transform="rotate(-90 80 114)"/>
+  <circle cx="80" cy="114" r="44" fill="none" stroke="#B4BCC6" stroke-width="13" stroke-dasharray="10.67 265.79" stroke-dashoffset="-249.37" transform="rotate(-90 80 114)"/>
+  <circle cx="80" cy="114" r="44" fill="none" stroke="#D4DAE1" stroke-width="13" stroke-dasharray="11.22 265.24" stroke-dashoffset="-262.64" transform="rotate(-90 80 114)"/>
   <text x="80" y="112" text-anchor="middle" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600">TS</text>
-  <text x="80" y="128" text-anchor="middle" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">57%</text>
+  <text x="80" y="128" text-anchor="middle" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">55%</text>
 
   <circle cx="158" cy="58" r="3.5" fill="#1F2328"/>
   <text x="168" y="62" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">TypeScript</text>
-  <text x="398" y="62" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">56.6%</text>
+  <text x="398" y="62" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">55.0%</text>
   <rect x="154" y="69" width="244" height="4.5" rx="2.25" fill="#EAECEF"/>
-  <rect x="154" y="69" width="138" height="4.5" rx="2.25" fill="#1F2328"/>
+  <rect x="154" y="69" width="134" height="4.5" rx="2.25" fill="#1F2328"/>
   <circle cx="158" cy="86" r="3.5" fill="#525B66"/>
   <text x="168" y="90" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">Rust</text>
-  <text x="398" y="90" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">20.4%</text>
+  <text x="398" y="90" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">22.2%</text>
   <rect x="154" y="97" width="244" height="4.5" rx="2.25" fill="#EAECEF"/>
-  <rect x="154" y="97" width="50" height="4.5" rx="2.25" fill="#525B66"/>
+  <rect x="154" y="97" width="54" height="4.5" rx="2.25" fill="#525B66"/>
   <circle cx="158" cy="114" r="3.5" fill="#858E99"/>
   <text x="168" y="118" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">CSS</text>
-  <text x="398" y="118" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">13.7%</text>
+  <text x="398" y="118" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">13.0%</text>
   <rect x="154" y="125" width="244" height="4.5" rx="2.25" fill="#EAECEF"/>
-  <rect x="154" y="125" width="33" height="4.5" rx="2.25" fill="#858E99"/>
+  <rect x="154" y="125" width="32" height="4.5" rx="2.25" fill="#858E99"/>
   <circle cx="158" cy="142" r="3.5" fill="#B4BCC6"/>
   <text x="168" y="146" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">Vue</text>
-  <text x="398" y="146" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">4.9%</text>
+  <text x="398" y="146" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">4.8%</text>
   <rect x="154" y="153" width="244" height="4.5" rx="2.25" fill="#EAECEF"/>
   <rect x="154" y="153" width="12" height="4.5" rx="2.25" fill="#B4BCC6"/>
   <circle cx="158" cy="170" r="3.5" fill="#D4DAE1"/>
   <text x="168" y="174" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">Other</text>
-  <text x="398" y="174" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">4.4%</text>
+  <text x="398" y="174" text-anchor="end" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">5.0%</text>
   <rect x="154" y="181" width="244" height="4.5" rx="2.25" fill="#EAECEF"/>
-  <rect x="154" y="181" width="11" height="4.5" rx="2.25" fill="#D4DAE1"/>
+  <rect x="154" y="181" width="12" height="4.5" rx="2.25" fill="#D4DAE1"/>
 </svg>
