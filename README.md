@@ -43,11 +43,11 @@
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/work-1-light.svg">
       <img src="assets/cards/work-1-light.svg" alt="Snoop" width="48.5%">
     </picture>
-  </a>&nbsp;<a href="https://github.com/DuskbitStudio/MeMeMio">
+  </a>&nbsp;<a href="https://github.com/CikeSeven/jotsy">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/work-2-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/work-2-light.svg">
-      <img src="assets/cards/work-2-light.svg" alt="MeMeMio" width="48.5%">
+      <img src="assets/cards/work-2-light.svg" alt="jotsy" width="48.5%">
     </picture>
   </a>
 </p>
