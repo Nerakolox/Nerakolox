@@ -24,14 +24,14 @@
   <rect x="86" y="166" width="24" height="4" rx="3" fill="#48505B"/>
   <rect x="118" y="166" width="24" height="4" rx="3" fill="#48505B"/>
   <rect x="150" y="166" width="24" height="4" rx="3" fill="#48505B"/>
-  <rect x="182" y="166" width="24" height="4" rx="3" fill="#48505B"/>
-  <rect x="214" y="146" width="24" height="24" rx="3" fill="#A8B1BC"/>
-  <rect x="246" y="130" width="24" height="40" rx="3" fill="#F0F6FC"/>
-  <rect x="278" y="133" width="24" height="37" rx="3" fill="#F0F6FC"/>
-  <rect x="310" y="153" width="24" height="17" rx="3" fill="#707985"/>
-  <rect x="342" y="159" width="24" height="11" rx="3" fill="#707985"/>
-  <rect x="374" y="126" width="24" height="44" rx="3" fill="#F0F6FC"/>
+  <rect x="182" y="146" width="24" height="24" rx="3" fill="#A8B1BC"/>
+  <rect x="214" y="130" width="24" height="40" rx="3" fill="#F0F6FC"/>
+  <rect x="246" y="133" width="24" height="37" rx="3" fill="#F0F6FC"/>
+  <rect x="278" y="153" width="24" height="17" rx="3" fill="#707985"/>
+  <rect x="310" y="159" width="24" height="11" rx="3" fill="#707985"/>
+  <rect x="342" y="126" width="24" height="44" rx="3" fill="#F0F6FC"/>
+  <rect x="374" y="166" width="24" height="4" rx="3" fill="#48505B"/>
 
   <text x="22" y="189" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">LAST 12 MONTHS</text>
-  <text x="398" y="189" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">synced 2026-12-31</text>
+  <text x="398" y="189" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">synced 2027-01-01</text>
 </svg>
